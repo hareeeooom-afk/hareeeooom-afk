@@ -32,7 +32,7 @@
 
 ### 🚀 About Me
 
-- 🔭 **Currently building:** Backend microservices with **Java 21 & Spring Boot**, plus quantitative screeners and F&O analytics tools.
+
 - 🧪 **Research background:** Completed a summer research internship at **IIT (ISM) Dhanbad**, working on multi-UAV task allocation, energy management, and distributed simulations.
 - ☁️ **Certified:** **AWS Certified Cloud Practitioner (CLF-C02)** & NPTEL Elite in Machine Learning (IIT Kharagpur).
 - 🌱 **Exploring:** System design, Spring Boot concurrency/caching, Salesforce development, and local LLMs.
