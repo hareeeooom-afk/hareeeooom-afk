@@ -124,9 +124,7 @@
   <img src="https://streak-stats.demolab.com?user=hareeeooom-afk&background=001B48&border=00D4FF&stroke=00D4FF&ring=00F7FF&fire=E8FBFF&currStreakNum=E8FBFF&sideNums=00F7FF&currStreakLabel=00D4FF&sideLabels=BAE6FD&dates=7DD3FC" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hareeeooom-afk&bg_color=001B48&color=E8FBFF&line=00F7FF&point=E8FBFF&area=true&area_color=0052CC&hide_border=false" alt="Live Contribution Activity Graph" />
-</div>
+
 
 <div align="center">
   <i>Always open to collaborating on financial analytics, backend systems, applied ML, and quant/fintech projects. Feel free to reach out at <a href="mailto:anadisat@gmail.com">anadisat@gmail.com</a>!</i>
