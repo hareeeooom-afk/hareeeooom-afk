@@ -17,7 +17,7 @@
   <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-001B48?style=for-the-badge&logo=linkedin&logoColor=00F7FF" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/YOUR-LEETCODE" target="_blank">
+ <a href="https://leetcode.com/u/ANADISATYAM_29/" target="_blank">LeetCode</a>
     <img src="https://img.shields.io/badge/LeetCode-001B48?style=for-the-badge&logo=leetcode&logoColor=E8FBFF" alt="LeetCode" />
   </a>
   <a href="mailto:YOUR-EMAIL@example.com">
