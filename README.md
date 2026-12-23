@@ -14,7 +14,7 @@
 
 <!-- Social & Profile Badges (Neon Blue Theme) -->
 <p align="center">
-  <a href="\href{https://linkedin.com/in/https://www.linkedin.com/in/anadisatyam-hari-om-7291b3280/}{LinkedIn}" target="_blank">
+  <a href="https://linkedin.com/in/https://www.linkedin.com/in/anadisatyam-hari-om-7291b3280/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-001B48?style=for-the-badge&logo=linkedin&logoColor=00F7FF" alt="LinkedIn" />
   </a>
 <a href="https://leetcode.com/u/ANADISATYAM_29/" target="_blank">
